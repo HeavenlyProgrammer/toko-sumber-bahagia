@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Toko Sumber Bahagia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a16b7fcf9a3e209b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#E8F3EC',
+        'on-primary-soft': '#143D23',
+        'highlight': '#D90368',
+        'on-highlight': '#FFFFFF',
+        'highlight-soft': '#FFE5F1',
+        'on-highlight-soft': '#9E004A',
+        'sidebar': '#122117',
+        'on-sidebar': '#FFFFFF',
+        'sidebar-muted': '#9BB0A1',
+        'sidebar-surface': '#23382A',
+        'warm-canvas': '#F8F7F4',
+        'on-warm-canvas': '#161D18',
+        'surface': '#FFFFFF',
+        'on-surface': '#161D18',
+        'surface-subtle': '#F1F3F1',
+        'on-surface-subtle': '#424D45',
+        'text-muted': '#5E6B62',
+        'border-subtle': '#E2E6E3',
+        'success': '#2E9E4B',
+        'success-text': '#157A1A',
+        'success-soft': '#ECFDF5',
+        'danger': '#D83B17',
+        'danger-text': '#B82909',
+        'danger-soft': '#FEF2F2',
+        'warning': '#D4A024',
+        'warning-text': '#9A6700',
+        'warning-soft': '#FFFBEB',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-variant': '#F8F7F4',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#E5E7EB',
+        'dark-background': '#161616',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#1F2024',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#2C2C2C',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface font-body antialiased">
+  <main class="min-h-screen flex items-center justify-center p-6">
+    <section class="w-full max-w-md bg-surface rounded-xl border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.06)] overflow-hidden">
+      <!-- Top Brand Banner (blends logo seamlessly into deep pine) -->
+      <div class="bg-sidebar px-8 py-7 flex flex-col items-center justify-center gap-2">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCACkHbOCK-yYMrDfa7KJ0rc-aYBfiuHwxSw_ka0IsUF9H1d3HtHZ6fPZ1IBvZbGeL9KcEAGkncsMH6v61dqDA96v0j-W2KnZmioidZ17xue5l0oV3Eb6LIFfYOcWXdm9YbM6Alfc3_CGLDHLOTYnuzb121V1MJ8ouQN0VT9kqyQKtRpjTacb-6Cxj5mfaAjWLnFzpgoss3IgEKoh8SFh8zzrwfxyf1zmHnZnHbqXJn23nKhQSx4b-j5Mn99Vcaa-JW" alt="Toko Sumber Bahagia" class="h-20 w-auto object-contain" data-stitch-original-src="5e70bfe5982788da===../../images/logo_sumber_bahagia_dark.jpg">
+        <p data-design-text-token="label-md" class="text-label-md text-sidebar-muted">Sistem Kasir, Stok &amp; Keuangan</p>
+      </div>
+
+      <!-- Login Form -->
+      <form action="../dashboard/Dashboard.html" class="p-8 flex flex-col gap-5">
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Masuk ke Akun Staf</h1>
+          <p data-design-text-token="body-sm" class="text-body-sm text-text-muted mt-1">Gunakan email dan kata sandi terdaftar sesuai peran Anda.</p>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Email Staf</span>
+          <div class="relative">
+            <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted text-title-md pointer-events-none" aria-hidden="true">mail</span>
+            <input type="email" value="budi@sumberbahagia.id" required class="w-full rounded border border-border-subtle bg-surface pl-10 pr-4 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Kata Sandi</span>
+          <div class="relative">
+            <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted text-title-md pointer-events-none" aria-hidden="true">lock</span>
+            <input id="password-input" type="password" value="••••••••••••" required class="w-full rounded border border-border-subtle bg-surface pl-10 pr-11 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <button type="button" onclick="const i=document.getElementById(&#39;password-input&#39;);i.type=i.type===&#39;password&#39;?&#39;text&#39;:&#39;password&#39;" aria-label="Tampilkan kata sandi" class="absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-on-surface p-1">
+              <span class="material-symbols-outlined text-title-md">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex items-center justify-between gap-2">
+          <label class="inline-flex items-center gap-2 text-body-sm text-on-surface-subtle">
+            <input type="checkbox" checked class="rounded border-border-subtle text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm">Ingat sesi 12 jam</span>
+          </label>
+          <span data-design-text-token="label-md" class="text-label-md text-primary">Hubungi Owner jika lupa</span>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full bg-primary hover:bg-on-primary-soft text-on-primary rounded py-3 px-4 font-label text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Masuk ke Dashboard</span>
+        </button>
+
+        <div class="rounded bg-surface-subtle px-3.5 py-2.5 flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-highlight shrink-0" aria-hidden="true">shield</span>
+          <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-subtle">Akun terkunci otomatis 15 menit setelah 5 kali percobaan gagal.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+
+</body></html>

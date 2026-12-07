@@ -1,0 +1,446 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk — Toko Sumber Bahagia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a16b7fcf9a3e209b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#E8F3EC',
+        'on-primary-soft': '#143D23',
+        'highlight': '#D90368',
+        'on-highlight': '#FFFFFF',
+        'highlight-soft': '#FFE5F1',
+        'on-highlight-soft': '#9E004A',
+        'sidebar': '#122117',
+        'on-sidebar': '#FFFFFF',
+        'sidebar-muted': '#9BB0A1',
+        'sidebar-surface': '#23382A',
+        'warm-canvas': '#F8F7F4',
+        'on-warm-canvas': '#161D18',
+        'surface': '#FFFFFF',
+        'on-surface': '#161D18',
+        'surface-subtle': '#F1F3F1',
+        'on-surface-subtle': '#424D45',
+        'text-muted': '#5E6B62',
+        'border-subtle': '#E2E6E3',
+        'success': '#2E9E4B',
+        'success-text': '#157A1A',
+        'success-soft': '#ECFDF5',
+        'danger': '#D83B17',
+        'danger-text': '#B82909',
+        'danger-soft': '#FEF2F2',
+        'warning': '#D4A024',
+        'warning-text': '#9A6700',
+        'warning-soft': '#FFFBEB',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-variant': '#F8F7F4',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#E5E7EB',
+        'dark-background': '#161616',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#1F2024',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#2C2C2C',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Tablet/Mobile Top Header -->
+    <header class="lg:hidden flex items-center justify-between bg-sidebar text-on-sidebar px-4 py-2.5 sticky top-0 z-30">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCACkHbOCK-yYMrDfa7KJ0rc-aYBfiuHwxSw_ka0IsUF9H1d3HtHZ6fPZ1IBvZbGeL9KcEAGkncsMH6v61dqDA96v0j-W2KnZmioidZ17xue5l0oV3Eb6LIFfYOcWXdm9YbM6Alfc3_CGLDHLOTYnuzb121V1MJ8ouQN0VT9kqyQKtRpjTacb-6Cxj5mfaAjWLnFzpgoss3IgEKoh8SFh8zzrwfxyf1zmHnZnHbqXJn23nKhQSx4b-j5Mn99Vcaa-JW" alt="Toko Sumber Bahagia" class="h-10 w-auto object-contain" data-stitch-original-src="5e70bfe5982788da===../../images/logo_sumber_bahagia_dark.jpg">
+      <button type="button" onclick="document.getElementById(&#39;mobile-drawer&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Buka menu" class="p-2 rounded text-on-sidebar hover:bg-sidebar-surface">
+        <span class="material-symbols-outlined text-headline-md">menu</span>
+      </button>
+    </header>
+
+    <!-- Left Sidebar (Shared Shell) -->
+    <aside id="mobile-drawer" class="hidden lg:flex flex-col justify-between w-full lg:w-[250px] shrink-0 bg-sidebar text-on-sidebar min-h-screen p-5 z-20">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-center px-1 pt-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCACkHbOCK-yYMrDfa7KJ0rc-aYBfiuHwxSw_ka0IsUF9H1d3HtHZ6fPZ1IBvZbGeL9KcEAGkncsMH6v61dqDA96v0j-W2KnZmioidZ17xue5l0oV3Eb6LIFfYOcWXdm9YbM6Alfc3_CGLDHLOTYnuzb121V1MJ8ouQN0VT9kqyQKtRpjTacb-6Cxj5mfaAjWLnFzpgoss3IgEKoh8SFh8zzrwfxyf1zmHnZnHbqXJn23nKhQSx4b-j5Mn99Vcaa-JW" alt="Toko Sumber Bahagia" class="h-16 w-auto object-contain" data-stitch-original-src="5e70bfe5982788da===../../images/logo_sumber_bahagia_dark.jpg">
+        </div>
+
+        <nav aria-label="Menu Utama" class="flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="body-md" class="text-body-md">Dashboard</span>
+          </a>
+          <a href="../kasir-pos/KasirPOS.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="body-md" class="text-body-md">Kasir (POS)</span>
+          </a>
+          <a href="../produk/Produk.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary text-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bike</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Produk</span>
+          </a>
+          <a href="../stok/Stok.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="body-md" class="text-body-md">Stok</span>
+          </a>
+          <a href="../supplier/Supplier.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="body-md" class="text-body-md">Supplier</span>
+          </a>
+          <a href="../pelanggan/Pelanggan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span data-design-text-token="body-md" class="text-body-md">Pelanggan</span>
+          </a>
+          <a href="../notifikasi/Notifikasi.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span data-design-text-token="body-md" class="text-body-md">Notifikasi</span>
+          </a>
+          <a href="../pengaturan/Pengaturan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span data-design-text-token="body-md" class="text-body-md">Pengaturan</span>
+          </a>
+        </nav>
+
+        <hr class="border-sidebar-surface">
+
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="px-3.5 pb-1.5 text-label-md text-sidebar-muted">Laporan</span>
+          <a href="../keuangan/Keuangan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="body-md" class="text-body-md">Keuangan</span>
+          </a>
+          <a href="../pemasukan-pengeluaran/PemasukanPengeluaran.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_vert</span>
+            <span data-design-text-token="body-md" class="text-body-md">Pemasukan &amp; Pengeluaran</span>
+          </a>
+          <a href="../riwayat-transaksi/RiwayatTransaksi.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="body-md" class="text-body-md">Riwayat Transaksi</span>
+          </a>
+          <a href="../laporan-penjualan/LaporanPenjualan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="body-md" class="text-body-md">Laporan Penjualan</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6">
+        <button type="button" class="w-full flex items-center justify-center gap-2.5 bg-sidebar-surface hover:bg-on-surface-subtle text-on-sidebar rounded py-2.5 px-4 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Produk Content -->
+    <main class="flex-1 p-6 lg:p-8 pb-24 lg:pb-8 flex flex-col gap-6 min-w-0">
+      <!-- Page Header -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Katalog Produk</h1>
+          <p data-design-text-token="body-sm" class="text-body-sm text-text-muted">Kelola master data sepeda, sparepart, aksesoris, SKU, barcode, dan harga beli/jual</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 bg-surface text-on-surface border border-border-subtle rounded px-4 py-2.5 text-label-lg font-label hover:bg-surface-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-lg">Impor CSV</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 bg-primary text-on-primary rounded px-4 py-2.5 text-label-lg font-label hover:bg-on-primary-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Tambah Produk</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Tabs & Search -->
+      <section class="bg-surface rounded-lg p-6 border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.05)] flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Kategori Produk">
+            <button type="button" role="tab" aria-selected="true" class="px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-md">Semua (148)</button>
+            <button type="button" role="tab" aria-selected="false" class="px-3.5 py-2 rounded-full bg-surface-subtle text-on-surface-subtle hover:bg-border-subtle font-label text-label-md transition-colors duration-state-change">Sepeda Gunung</button>
+            <button type="button" role="tab" aria-selected="false" class="px-3.5 py-2 rounded-full bg-surface-subtle text-on-surface-subtle hover:bg-border-subtle font-label text-label-md transition-colors duration-state-change">Sepeda Lipat</button>
+            <button type="button" role="tab" aria-selected="false" class="px-3.5 py-2 rounded-full bg-surface-subtle text-on-surface-subtle hover:bg-border-subtle font-label text-label-md transition-colors duration-state-change">Sepeda Road</button>
+            <button type="button" role="tab" aria-selected="false" class="px-3.5 py-2 rounded-full bg-surface-subtle text-on-surface-subtle hover:bg-border-subtle font-label text-label-md transition-colors duration-state-change">Sparepart</button>
+            <button type="button" role="tab" aria-selected="false" class="px-3.5 py-2 rounded-full bg-surface-subtle text-on-surface-subtle hover:bg-border-subtle font-label text-label-md transition-colors duration-state-change">Aksesoris</button>
+          </div>
+          <div class="relative w-full sm:w-80">
+            <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted text-title-md pointer-events-none" aria-hidden="true">qr_code_scanner</span>
+            <input type="search" placeholder="Cari nama, SKU, atau barcode..." class="w-full rounded-full border border-border-subtle bg-surface pl-10 pr-4 py-2 text-body-md text-on-surface placeholder:text-text-muted focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </div>
+
+        <!-- Product Catalog Table -->
+        <div class="w-full overflow-x-auto" data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border-subtle text-text-muted">
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Produk</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">SKU &amp; Barcode</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Kategori</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Harga Beli</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Harga Jual</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Status</span></th>
+                <th scope="col" class="pb-3 text-right font-label"><span data-design-text-token="label-md" class="text-label-md">Aksi</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-subtle">
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrALR4y36HTyAc4Jw9QNNmUqrXlgw32mQnxWePkTT1_TUFOeKcgga0QFvbgO2vOh3ee1h0mO1Yny8Btu9_EpwpeILKpErqKnoInkhSu7SpM5Oi9AIaL5_yM_c4cw2F7jsTmzrbA3Ulc60f6t5xi7l3iezI1kRzPlixiO2bq5cyK-e4XH1CbmovQgJz-IN7Uxg2uMWhr_owN9VMA2kY2ApTbMB0qYZvxzwQLZBoaC7uKUZ3OaToPFiHQp12A" alt="Polygon Xtrada 6" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="5f9d2d4fd1cd769e===../../images/bike_mtb_polygon.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Polygon Xtrada 6</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Stok: 8 unit (Min. 3)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">MTB-PLG-006</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">8997012001064</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Sepeda Gunung</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 5.600.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 6.850.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl-A-66bIoGo4gvRS5QUSgi5FoWrL15glUtbWMRKPjHXJI_JpXSPSJBcDx3-2aLKNTtZ_0pgBX0E6nL9iCG9Duw-7I1U5-ZG7CjFYgV8sM8kHYxZmhnS1yVyprzBilDPEZL_Vp4pg3n0lp4wUy8ldEO_GgR2TUmLFwwhuJbIn1TUSQgyUeyVtmjADvwA6N7H0YE9WIu8GLzQKk6czTtZcXGUz3aDz2bKhajneqPFMWIGVLW6WGsVPM344" alt="Thrill Ardent 2.0" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="c052a86f33c800df===../../images/bike_road_thrill.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Thrill Ardent 2.0</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Stok: 2 unit (Min. 3)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">RD-THR-002</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">8997012002023</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Sepeda Road</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 7.450.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 8.900.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU-nH3EvPtY351yYcOANtM0Opb_yDsVafp2By1qQuMbKdERh8KxfsHoPMimpLm2Ed4mafLK_FzxEFRppPnrnYIbj7tj5atV7lP-0CDJoG5K_3ip2Cl8p-GCoo5ipZap-SfEwBOfz_Li5QoZ0zL-5EurnWhF5f-JUylkxxwar0ZxIV7a7fyKjNS2oL-EzliY8TwD2aPE3ccENjSWHlrdiPdowXSnkInGF_EwZZ0_XeFg_Wn2e3mUvAEKxVN7Q" alt="United Trifold 8S" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="758a30ceeab312cd===../../images/bike_folding_united.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">United Trifold 8S</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Stok: 5 unit (Min. 2)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">FLD-UNT-008</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">8997012003082</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Sepeda Lipat</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 3.450.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 4.250.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBP4AX8iuFTg-O29y9oP-e4we_XQ0YF4-hGe2-s9lFn91Dk0w4D6AT3GJmjhisAmAvx-r-qGzzexYHrA92AL40pvJVVbGH88OllrT1vCvvdDqLHAqE29R55jM4K-WTeC4xfxGA889-ZDPPzirbWV3fKuqZVwtb6yj5V78Rrrh-0n9RZzk8uhYddDYZPHDpdZAUGWVum19GAmUwNjq1lOqHroSF13zJDNeaieRVfYbd_MvbNnfCwBlfhEkW8yw" alt="Rantai Shimano HG54" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="1790c57322e87aac===../../images/part_rantai_shimano.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Rantai Shimano HG54</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-highlight">Stok: 0 pcs (Min. 5)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">SPR-SHM-054</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">4524667723158</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Sparepart</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 235.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 320.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB42gAcK7YWLU8TM9orm8KJoh8MJ27k2EvdhRmk4z_V7BqXrHmrcI1DhB52Jn7jvcN3PSaTmT7cd6DVFtJj08vi2piknaZwxE1ivEAGC-Ckw7KZCf1mV0_50j5Tq6kMZUSABgMdlB3pwMLyZhve313Q-6ZNG-fOys-5gtaop5H_MYhFV9rOhLLWteIRQ0eDh2FneEf2G3VSPileOEaZrrm6b2BsecX8i2e7LKryqizChFB7sha5OILQXhg" alt="Helm Pacific Aero" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="095436d29b80c501===../../images/part_helm_sepeda.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Helm Pacific Aero</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Stok: 18 pcs (Min. 5)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">AKS-PCF-012</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">8997012004126</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Aksesoris</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 195.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 285.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrACkzPFfWWxbf_lq_EjRF_XKlXy-ZhxZYU8ayxEFsalv2AUwwY4_IptBmGVFrkMTY_0T-V4ntj7pd8wpJ02uqhORST4bvEN87bN9ipupMk3JzhDeSlJg5cwpzUxj36qiRYiHbkFgLbklpD0WMNPYej78BAC0C0jkXMHSJxyd2honmj_oApl8YYakUK1NkXEFhmIEG4RHpMEestzOkdbE5xpkutaL0XzCUUCp4bMo2h_nxtLbxMuCa7u" alt="Lampu LED Cateye Volt" class="w-12 h-9 rounded object-cover border border-border-subtle shrink-0" data-stitch-original-src="7d441a4c9e3bb24f===../../images/part_lampu_led.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Lampu LED Cateye Volt</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Stok: 14 pcs (Min. 4)</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4 tabular-nums">
+                  <p data-design-text-token="body-sm" class="text-body-sm text-on-surface font-label">AKS-CTY-009</p>
+                  <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">4990173031764</p>
+                </td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Aksesoris</span></td>
+                <td class="py-3.5 pr-4 tabular-nums"><span data-design-text-token="body-sm" class="text-body-sm text-text-muted">Rp 150.000</span></td>
+                <td class="py-3.5 pr-4 tabular-nums font-label"><span data-design-text-token="body-md" class="text-body-md text-on-surface">Rp 245.000</span></td>
+                <td class="py-3.5 pr-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-md" class="text-label-md">Aktif</span>
+                  </span>
+                </td>
+                <td class="py-3.5 text-right">
+                  <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">Ubah</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navigasi Bawah" class="lg:hidden fixed bottom-0 inset-x-0 bg-surface border-t border-border-subtle px-4 py-2 flex items-center justify-around z-30">
+      <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">grid_view</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Dashboard</span>
+      </a>
+      <a href="../kasir-pos/KasirPOS.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">point_of_sale</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Kasir</span>
+      </a>
+      <a href="../stok/Stok.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">inventory_2</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Stok</span>
+      </a>
+      <a href="../keuangan/Keuangan.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Keuangan</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

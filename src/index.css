@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B4D2E;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #E8F3EC;
+  --color-on-primary-soft: #143D23;
+
+  --color-highlight: #D90368;
+  --color-on-highlight: #FFFFFF;
+  --color-highlight-soft: #FFE5F1;
+  --color-on-highlight-soft: #9E004A;
+
+  --color-sidebar: #122117;
+  --color-on-sidebar: #FFFFFF;
+  --color-sidebar-muted: #9BB0A1;
+  --color-sidebar-surface: #23382A;
+
+  --color-warm-canvas: #F8F7F4;
+  --color-on-warm-canvas: #161D18;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #161D18;
+  --color-surface-subtle: #F1F3F1;
+  --color-on-surface-subtle: #424D45;
+  --color-text-muted: #5E6B62;
+  --color-border-subtle: #E2E6E3;
+
+  --color-success: #2E9E4B;
+  --color-success-text: #157A1A;
+  --color-success-soft: #ECFDF5;
+  --color-danger: #D83B17;
+  --color-danger-text: #B82909;
+  --color-danger-soft: #FEF2F2;
+  --color-warning: #D4A024;
+  --color-warning-text: #9A6700;
+  --color-warning-soft: #FFFBEB;
+
+  --color-light-background: #FFFFFF;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .thermal-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 80mm !important;
+    width: 80mm !important;
+    margin: 0 auto !important;
+    padding: 4mm !important;
+  }
+}

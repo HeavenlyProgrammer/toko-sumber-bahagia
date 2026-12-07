@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan — Toko Sumber Bahagia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a16b7fcf9a3e209b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#E8F3EC',
+        'on-primary-soft': '#143D23',
+        'highlight': '#D90368',
+        'on-highlight': '#FFFFFF',
+        'highlight-soft': '#FFE5F1',
+        'on-highlight-soft': '#9E004A',
+        'sidebar': '#122117',
+        'on-sidebar': '#FFFFFF',
+        'sidebar-muted': '#9BB0A1',
+        'sidebar-surface': '#23382A',
+        'warm-canvas': '#F8F7F4',
+        'on-warm-canvas': '#161D18',
+        'surface': '#FFFFFF',
+        'on-surface': '#161D18',
+        'surface-subtle': '#F1F3F1',
+        'on-surface-subtle': '#424D45',
+        'text-muted': '#5E6B62',
+        'border-subtle': '#E2E6E3',
+        'success': '#2E9E4B',
+        'success-text': '#157A1A',
+        'success-soft': '#ECFDF5',
+        'danger': '#D83B17',
+        'danger-text': '#B82909',
+        'danger-soft': '#FEF2F2',
+        'warning': '#D4A024',
+        'warning-text': '#9A6700',
+        'warning-soft': '#FFFBEB',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-variant': '#F8F7F4',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#E5E7EB',
+        'dark-background': '#161616',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#1F2024',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#2C2C2C',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Tablet/Mobile Top Header -->
+    <header class="lg:hidden flex items-center justify-between bg-sidebar text-on-sidebar px-4 py-2.5 sticky top-0 z-30">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCACkHbOCK-yYMrDfa7KJ0rc-aYBfiuHwxSw_ka0IsUF9H1d3HtHZ6fPZ1IBvZbGeL9KcEAGkncsMH6v61dqDA96v0j-W2KnZmioidZ17xue5l0oV3Eb6LIFfYOcWXdm9YbM6Alfc3_CGLDHLOTYnuzb121V1MJ8ouQN0VT9kqyQKtRpjTacb-6Cxj5mfaAjWLnFzpgoss3IgEKoh8SFh8zzrwfxyf1zmHnZnHbqXJn23nKhQSx4b-j5Mn99Vcaa-JW" alt="Toko Sumber Bahagia" class="h-10 w-auto object-contain" data-stitch-original-src="5e70bfe5982788da===../../images/logo_sumber_bahagia_dark.jpg">
+      <button type="button" onclick="document.getElementById(&#39;mobile-drawer&#39;).classList.toggle(&#39;hidden&#39;)" aria-label="Buka menu" class="p-2 rounded text-on-sidebar hover:bg-sidebar-surface">
+        <span class="material-symbols-outlined text-headline-md">menu</span>
+      </button>
+    </header>
+
+    <!-- Left Sidebar (Shared Shell) -->
+    <aside id="mobile-drawer" class="hidden lg:flex flex-col justify-between w-full lg:w-[250px] shrink-0 bg-sidebar text-on-sidebar min-h-screen p-5 z-20">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-center px-1 pt-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCACkHbOCK-yYMrDfa7KJ0rc-aYBfiuHwxSw_ka0IsUF9H1d3HtHZ6fPZ1IBvZbGeL9KcEAGkncsMH6v61dqDA96v0j-W2KnZmioidZ17xue5l0oV3Eb6LIFfYOcWXdm9YbM6Alfc3_CGLDHLOTYnuzb121V1MJ8ouQN0VT9kqyQKtRpjTacb-6Cxj5mfaAjWLnFzpgoss3IgEKoh8SFh8zzrwfxyf1zmHnZnHbqXJn23nKhQSx4b-j5Mn99Vcaa-JW" alt="Toko Sumber Bahagia" class="h-16 w-auto object-contain" data-stitch-original-src="5e70bfe5982788da===../../images/logo_sumber_bahagia_dark.jpg">
+        </div>
+
+        <nav aria-label="Menu Utama" class="flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="body-md" class="text-body-md">Dashboard</span>
+          </a>
+          <a href="../kasir-pos/KasirPOS.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="body-md" class="text-body-md">Kasir (POS)</span>
+          </a>
+          <a href="../produk/Produk.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bike</span>
+            <span data-design-text-token="body-md" class="text-body-md">Produk</span>
+          </a>
+          <a href="../stok/Stok.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="body-md" class="text-body-md">Stok</span>
+          </a>
+          <a href="../supplier/Supplier.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="body-md" class="text-body-md">Supplier</span>
+          </a>
+          <a href="../pelanggan/Pelanggan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span data-design-text-token="body-md" class="text-body-md">Pelanggan</span>
+          </a>
+          <a href="../notifikasi/Notifikasi.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span data-design-text-token="body-md" class="text-body-md">Notifikasi</span>
+          </a>
+          <a href="../pengaturan/Pengaturan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary text-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pengaturan</span>
+          </a>
+        </nav>
+
+        <hr class="border-sidebar-surface">
+
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="px-3.5 pb-1.5 text-label-md text-sidebar-muted">Laporan</span>
+          <a href="../keuangan/Keuangan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="body-md" class="text-body-md">Keuangan</span>
+          </a>
+          <a href="../pemasukan-pengeluaran/PemasukanPengeluaran.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_vert</span>
+            <span data-design-text-token="body-md" class="text-body-md">Pemasukan &amp; Pengeluaran</span>
+          </a>
+          <a href="../riwayat-transaksi/RiwayatTransaksi.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="body-md" class="text-body-md">Riwayat Transaksi</span>
+          </a>
+          <a href="../laporan-penjualan/LaporanPenjualan.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-sidebar-muted hover:text-on-sidebar hover:bg-sidebar-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="body-md" class="text-body-md">Laporan Penjualan</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6">
+        <button type="button" class="w-full flex items-center justify-center gap-2.5 bg-sidebar-surface hover:bg-on-surface-subtle text-on-sidebar rounded py-2.5 px-4 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Pengaturan Content -->
+    <main class="flex-1 p-6 lg:p-8 pb-24 lg:pb-8 flex flex-col gap-6 min-w-0">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Pengaturan Toko &amp; Sistem</h1>
+          <p data-design-text-token="body-sm" class="text-body-sm text-text-muted">Konfigurasi identitas toko, tarif PPN, aturan diskon batch, dan hak akses pengguna</p>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 bg-primary text-on-primary rounded px-4 py-2.5 text-label-lg font-label hover:bg-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+          <span data-design-text-token="label-lg">Simpan Perubahan</span>
+        </button>
+      </div>
+
+      <!-- Store Profile & Discount Rules -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+        <!-- Store & Tax Card -->
+        <article class="bg-surface rounded-lg p-6 border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.05)] flex flex-col gap-4 h-full">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Profil &amp; Pajak Toko</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5 sm:col-span-2">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Nama Toko (Setting.storeName)</span>
+              <input type="text" value="Toko Sumber Bahagia" class="rounded border border-border-subtle bg-surface px-3.5 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Tarif PPN (%)</span>
+              <input type="text" value="11" class="rounded border border-border-subtle bg-surface px-3.5 py-2 text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Batas Diskon Manual Kasir</span>
+              <input type="text" value="5%" class="rounded border border-border-subtle bg-surface px-3.5 py-2 text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5 sm:col-span-2">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-subtle">Zona Waktu Bisnis</span>
+              <select class="rounded border border-border-subtle bg-surface px-3.5 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option selected>Asia/Jakarta (WIB, UTC+7)</option>
+                <option>Asia/Makassar (WITA, UTC+8)</option>
+              </select>
+            </label>
+          </div>
+          <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Diskon manual di atas 5% atau harga di bawah harga beli memerlukan PIN Supervisor / Owner.</p>
+        </article>
+
+        <!-- Pricing & Batch Discount Rules -->
+        <article class="bg-surface rounded-lg p-6 border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.05)] flex flex-col gap-4 h-full">
+          <div class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Aturan Diskon Batch &amp; Harga</h2>
+            <span data-design-text-token="label-sm" class="bg-primary-soft text-on-primary-soft px-2.5 py-1 rounded-full font-label text-label-sm">Tidak Ditumpuk</span>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <div class="p-3.5 rounded bg-surface-subtle flex items-center justify-between gap-3">
+              <div>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Batch Unit Sepeda (Reseller &amp; Instansi)</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-muted">5–9 unit: 5% · 10–24 unit: 8% · ≥ 25 unit: 12%</p>
+              </div>
+              <button type="button" class="text-label-md font-label text-primary hover:underline shrink-0">Ubah</button>
+            </div>
+
+            <div class="p-3.5 rounded bg-surface-subtle flex items-center justify-between gap-3">
+              <div>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Batch Sparepart &amp; Aksesoris (Semua)</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-muted">≥ 6 pcs: 3% · ≥ 12 pcs: 6% · ≥ 24 pcs: 10%</p>
+              </div>
+              <button type="button" class="text-label-md font-label text-primary hover:underline shrink-0">Ubah</button>
+            </div>
+
+            <div class="p-3.5 rounded bg-highlight-soft flex items-center justify-between gap-3">
+              <div>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-highlight-soft">Harga Lantai (Anti Jual Rugi)</p>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-highlight-soft">Harga setelah diskon tidak boleh di bawah harga beli tanpa override Owner.</p>
+              </div>
+              <span data-design-text-token="label-sm" class="bg-highlight text-on-highlight px-2.5 py-1 rounded-full font-label text-label-sm shrink-0">Aktif</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- User Roles & Staff (RBAC) -->
+      <section class="bg-surface rounded-lg p-6 border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.05)] flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pengguna &amp; Peran (RBAC)</h2>
+            <p data-design-text-token="body-sm" class="text-body-sm text-text-muted">Atur akses Owner, Admin, Kasir, Gudang, dan Keuangan serta PIN Supervisor</p>
+          </div>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 bg-surface text-on-surface border border-border-subtle rounded px-4 py-2 text-label-md font-label hover:bg-surface-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-md">Tambah Staf</span>
+          </button>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border-subtle text-text-muted">
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Nama Staf</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Peran</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Hak Akses Utama</span></th>
+                <th scope="col" class="pb-3 pr-4 font-label"><span data-design-text-token="label-md" class="text-label-md">Status</span></th>
+                <th scope="col" class="pb-3 text-right font-label"><span data-design-text-token="label-md" class="text-label-md">Aksi</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-subtle">
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1fdV47PRn1-jkX6vtVvyWAnQI836Fzs-vMiWOIL4y7FtSJt1i7D3VJK7l3V6wma4mzQcVyq2yv0_DBFQQoOylx3cGxhUBN4924dlEMDc3kn1CZd1o25iAz8mj0YECwrcobXznkeRQYnoAb38NRedk42QKgf2tbszTpfUKonjMf6sGFOSetmV-rq8-f5Jr9F0gD4I337IaCzWGVMHB941MiF7nNsV6kJrlorBnSqm6H4ghbx0" alt="Budi Santoso" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="85e4939a8c3edaa1===../../images/avatar_budi.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Budi Santoso</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">budi@sumberbahagia.id</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-primary-soft text-on-primary-soft font-label text-label-md">OWNER</span></td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Akses penuh, override harga lantai, audit log</span></td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label text-label-md">Aktif</span></td>
+                <td class="py-3.5 text-right"><button type="button" class="px-3 py-1.5 rounded border border-border-subtle text-label-md font-label hover:bg-surface-subtle">Atur</button></td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkCtSXANsSkCCPyXZzMS9r61-id8p8Diy5bWjeBT5b9AIRAdVJAbhAbl2XqWOQV-Z75XN2J6mly5YcSNzNuxDbVRApNoUfVSBrhx4dL8eXOOsxgI1-QqKBFVvymJWOjHQKQSyjJkKAQecX5DMM8b4Y-FEmafReRJNVFcJaZcFcegxaKnQpoIfkBD8Plw3EMMgDknQc_w7evZs0a2X5UMUUBGxsu3O5q8hansse89wvr1kDPA" alt="Siti Rahayu" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="0d578898ec84f419===../../images/avatar_siti.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Siti Rahayu</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">siti@sumberbahagia.id</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface-subtle font-label text-label-md">KASIR</span></td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">POS Kasir, buka/tutup shift, lihat stok</span></td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label text-label-md">Aktif</span></td>
+                <td class="py-3.5 text-right"><button type="button" class="px-3 py-1.5 rounded border border-border-subtle text-label-md font-label hover:bg-surface-subtle">Atur</button></td>
+              </tr>
+
+              <tr class="hover:bg-surface-subtle transition-colors duration-state-change">
+                <td class="py-3.5 pr-4">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAml4injpgLMTUrr5IOLi3v3eveBAfqnImXfbiAguKdgT4nQFo3tkHkwVwEyZSx4CCGzSGTLKX1q1npZHqvp_pvts4TyOMdPqTjg8rW_6MoWRKn9QVzSmVheJUpvFAo_-yBmO696Dqf4FRjZQ0ayqUhA4fVlyZ_thMTBmLdjdklfITEPAmMcCjXMsou59-kxuSONoc7bEZaSwSKpUh_vTD2h-ynqP1lScZhCgGr8tmLAQFOWg" alt="Agus Wijaya" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="4311c56d3b55def9===../../images/avatar_agus.jpg">
+                    <div>
+                      <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Agus Wijaya</p>
+                      <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">agus@sumberbahagia.id</p>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-warning-soft text-warning-text font-label text-label-md">GUDANG</span></td>
+                <td class="py-3.5 pr-4"><span data-design-text-token="body-sm" class="text-body-sm text-on-surface-subtle">Terima PO, stok opname, penyesuaian stok</span></td>
+                <td class="py-3.5 pr-4"><span class="px-2.5 py-1 rounded-full bg-success-soft text-success-text font-label text-label-md">Aktif</span></td>
+                <td class="py-3.5 text-right"><button type="button" class="px-3 py-1.5 rounded border border-border-subtle text-label-md font-label hover:bg-surface-subtle">Atur</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navigasi Bawah" class="lg:hidden fixed bottom-0 inset-x-0 bg-surface border-t border-border-subtle px-4 py-2 flex items-center justify-around z-30">
+      <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">grid_view</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Dashboard</span>
+      </a>
+      <a href="../kasir-pos/KasirPOS.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">point_of_sale</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Kasir</span>
+      </a>
+      <a href="../stok/Stok.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">inventory_2</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Stok</span>
+      </a>
+      <a href="../keuangan/Keuangan.html" class="flex flex-col items-center gap-0.5 text-text-muted">
+        <span class="material-symbols-outlined text-title-md">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Keuangan</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

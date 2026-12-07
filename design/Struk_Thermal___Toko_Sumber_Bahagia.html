@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Struk Thermal — Toko Sumber Bahagia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a16b7fcf9a3e209b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#E8F3EC',
+        'on-primary-soft': '#143D23',
+        'highlight': '#D90368',
+        'on-highlight': '#FFFFFF',
+        'highlight-soft': '#FFE5F1',
+        'on-highlight-soft': '#9E004A',
+        'sidebar': '#122117',
+        'on-sidebar': '#FFFFFF',
+        'sidebar-muted': '#9BB0A1',
+        'sidebar-surface': '#23382A',
+        'warm-canvas': '#F8F7F4',
+        'on-warm-canvas': '#161D18',
+        'surface': '#FFFFFF',
+        'on-surface': '#161D18',
+        'surface-subtle': '#F1F3F1',
+        'on-surface-subtle': '#424D45',
+        'text-muted': '#5E6B62',
+        'border-subtle': '#E2E6E3',
+        'success': '#2E9E4B',
+        'success-text': '#157A1A',
+        'success-soft': '#ECFDF5',
+        'danger': '#D83B17',
+        'danger-text': '#B82909',
+        'danger-soft': '#FEF2F2',
+        'warning': '#D4A024',
+        'warning-text': '#9A6700',
+        'warning-soft': '#FFFBEB',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-variant': '#F8F7F4',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#E5E7EB',
+        'dark-background': '#161616',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#1F2024',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#2C2C2C',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Task Flow Contextual Header -->
+    <header class="bg-surface border-b border-border-subtle px-6 py-4 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-20">
+      <div class="flex items-center gap-3">
+        <a href="../kasir-pos/KasirPOS.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-border-subtle text-on-surface hover:bg-surface-subtle text-label-md font-label transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Kembali ke Kasir</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pratinjau Struk Thermal (80mm)</h1>
+          <p data-design-text-token="label-sm" class="text-label-sm text-text-muted tabular-nums">INV-2026-844 · Transaksi Selesai</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="../riwayat-transaksi/RiwayatTransaksi.html" class="inline-flex items-center gap-2 bg-surface text-on-surface border border-border-subtle rounded px-4 py-2.5 text-label-lg font-label hover:bg-surface-subtle transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-lg">Riwayat</span>
+        </a>
+        <button data-component-id="button-highlight" data-component-type="button" data-component-variant="highlight" type="button" class="inline-flex items-center gap-2 bg-highlight text-on-highlight rounded px-5 py-2.5 text-label-lg font-label hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">print</span>
+          <span data-design-text-token="label-lg">Cetak Struk</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Centered 80mm Thermal Receipt Sheet -->
+    <main class="flex-1 p-6 lg:p-10 flex items-start justify-center">
+      <article class="w-full max-w-sm bg-surface rounded-lg border border-border-subtle shadow-[0_4px_20px_-2px_rgba(22,22,22,0.08)] p-6 flex flex-col gap-4">
+        <div class="text-center flex flex-col items-center gap-1 pb-3 border-b border-dashed border-border-subtle">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">TOKO SUMBER BAHAGIA</h2>
+          <p data-design-text-token="label-sm" class="text-label-sm text-text-muted">Jl. Raya Sepeda No. 88, Bandung</p>
+          <p data-design-text-token="label-sm" class="text-label-sm text-text-muted tabular-nums">Telp: (022) 720-8841</p>
+        </div>
+
+        <div class="flex flex-col gap-1 text-body-sm pb-3 border-b border-dashed border-border-subtle tabular-nums">
+          <div class="flex justify-between">
+            <span class="text-text-muted">No. Invoice</span>
+            <span class="font-label text-on-surface">INV-2026-844</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Tanggal</span>
+            <span class="text-on-surface">1 Des 2026, 11.30 WIB</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Kasir</span>
+            <span class="text-on-surface">Budi Santoso</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Pelanggan</span>
+            <span class="text-on-surface">Umum (Walk-in)</span>
+          </div>
+        </div>
+
+        <!-- Line Items -->
+        <div class="flex flex-col gap-2.5 pb-3 border-b border-dashed border-border-subtle">
+          <div class="flex justify-between gap-2 text-body-sm">
+            <div>
+              <p class="font-label text-on-surface">Polygon Xtrada 6</p>
+              <p class="text-label-sm text-text-muted tabular-nums">1 x Rp 6.850.000</p>
+            </div>
+            <span class="font-label text-on-surface tabular-nums shrink-0">Rp 6.850.000</span>
+          </div>
+          <div class="flex justify-between gap-2 text-body-sm">
+            <div>
+              <p class="font-label text-on-surface">Helm Pacific Aero</p>
+              <p class="text-label-sm text-text-muted tabular-nums">1 x Rp 285.000</p>
+            </div>
+            <span class="font-label text-on-surface tabular-nums shrink-0">Rp 285.000</span>
+          </div>
+          <div class="flex justify-between gap-2 text-body-sm">
+            <div>
+              <p class="font-label text-on-surface">Lampu LED Cateye Volt</p>
+              <p class="text-label-sm text-text-muted tabular-nums">1 x Rp 245.000</p>
+            </div>
+            <span class="font-label text-on-surface tabular-nums shrink-0">Rp 245.000</span>
+          </div>
+        </div>
+
+        <!-- Totals -->
+        <div class="flex flex-col gap-1.5 text-body-sm pb-3 border-b border-dashed border-border-subtle tabular-nums">
+          <div class="flex justify-between">
+            <span class="text-text-muted">Subtotal</span>
+            <span class="text-on-surface">Rp 7.380.000</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Diskon Manual</span>
+            <span class="text-danger-text">- Rp 150.000</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">PPN (11%)</span>
+            <span class="text-on-surface">Rp 795.300</span>
+          </div>
+          <div class="flex justify-between pt-1.5 border-t border-border-subtle">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Total Bayar</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Rp 8.025.300</span>
+          </div>
+        </div>
+
+        <!-- Payment & Footer -->
+        <div class="flex flex-col gap-1 text-body-sm tabular-nums">
+          <div class="flex justify-between">
+            <span class="text-text-muted">Metode Bayar</span>
+            <span class="font-label text-on-surface">Tunai</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Dibayar</span>
+            <span class="text-on-surface">Rp 8.050.000</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-text-muted">Kembalian</span>
+            <span class="font-label text-success-text">Rp 24.700</span>
+          </div>
+        </div>
+
+        <p data-design-text-token="label-sm" class="text-center text-label-sm text-text-muted pt-3 border-t border-dashed border-border-subtle">Terima kasih telah berbelanja di Toko Sumber Bahagia. Barang yang sudah dibeli dapat diretur sesuai syarat dan ketentuan.</p>
+      </article>
+    </main>
+  </div>
+
+
+</body></html>
